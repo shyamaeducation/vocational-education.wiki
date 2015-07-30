@@ -1,0 +1,1 @@
+# Welcome to the vocational training organization in india,### ![SHYAMA EDUCATIONAL GROUP](http://www.seg.org.in) wiki!
